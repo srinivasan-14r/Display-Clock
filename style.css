@@ -1,0 +1,23 @@
+.clock-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #002252;
+    color:#ffffff;
+    font-family: 'Arial', sans-serif;
+}
+
+#clock{
+    font-size: 100px;
+    font-weight: bold;
+    margin: 10px 0;
+    color: #eea731;
+}
+
+#date{
+    font-size: 30px;
+    opacity: 0.9;
+    color: rgb(180, 117, 88);
+}
