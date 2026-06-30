@@ -1,23 +1,38 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #041a3d, #0a2f63, #230f4a);
+    font-family: 'courier new', monospace;
+}
+
+
 .clock-container{
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    height: 100vh;
-    background-color: #002252;
-    color:#ffffff;
-    font-family: 'Arial', sans-serif;
+    padding: 50px 70px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.664);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
 }
 
 #clock{
     font-size: 100px;
     font-weight: bold;
     margin: 10px 0;
-    color: #eea731;
+    color: #1087cc;
+    text-shadow: 0 0 15px rgba(255, 203, 107, 0.5);
 }
 
 #date{
     font-size: 30px;
+    font-weight: bold;
     opacity: 0.9;
-    color: rgb(180, 117, 88);
+    color: rgb(0, 0, 0);
 }
